@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Marcelo Suzegan @msuzegan
-- 👀 I’m interested in remote work in IT
-- 🌱 I’m currently learning AWS Cloud
+- 👀 I’m interested in remote work in Digital Marketing
+- 🌱 I’m currently learning Go High Level advanced features
 - 💞️ I’m looking to collaborate on teamwork
 - 📫 How to reach me: msuzegan@gmail.com 
 - 😄 Pronouns: He
